@@ -25,6 +25,7 @@ if '--refresh' in sys.argv:
         # Census geometry is a versioned reference, not an hourly data feed.
         if filename.endswith('.zip') and (SNAP / filename).exists():
             continue
+        data = None
         for attempt in range(3):
             try:
                 request = urllib.request.Request(url, headers={'User-Agent': 'QuietCuts/1.0 (public WARN research)'})
@@ -32,9 +33,15 @@ if '--refresh' in sys.argv:
                 if not data: raise ValueError(f'Empty source: {filename}')
                 break
             except Exception:
-                if attempt == 2: raise
-                time.sleep(2 ** attempt)
-        (SNAP / filename).write_bytes(data)
+                if attempt == 2:
+                    if (SNAP / filename).exists() and (SNAP / filename).stat().st_size:
+                        print(f'Warning: failed to refresh {filename}; keeping previous snapshot', file=sys.stderr)
+                    else:
+                        raise
+                else:
+                    time.sleep(2 ** attempt)
+        if data is not None:
+            (SNAP / filename).write_bytes(data)
 
 def clean(s):
     return re.sub(r'\s+', ' ', str(s or '')).strip()
