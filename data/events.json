@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "retrievedDate": "2026-11-30",
+    "retrievedDate": "2026-12-01",
     "title": "Official WARN source snapshot",
     "counts": {
       "CA": 594,
-      "NY": 243,
+      "NY": 245,
       "WA": 15
     },
-    "totalRecords": 852,
+    "totalRecords": 854,
     "unit": "Source records / impacted sites; not deduplicated unique layoff events",
     "sampling": "CA: all detailed rows in current fiscal report; NY: default current dashboard CSV export; WA: first page of current database. These are different observation windows, not a representative comparative sample.",
     "caveats": [
@@ -28,12 +28,12 @@
       {
         "filename": "wa-db.txt",
         "url": "https://fortress.wa.gov/esd/file/WARN",
-        "sha256": "276ccd2d00a07a89bb9ee9730ff875bce9b926f6bd44bab7b6ab62b794827b97"
+        "sha256": "5a2953898aa67440af7b945a43f4eb05c8b545e57565531954585284c8d05243"
       },
       {
         "filename": "ny-csv.txt",
         "url": "https://public.tableau.com/views/WorkerAdjustmentRetrainingNotificationWARN/WARN.csv?:showVizHome=no",
-        "sha256": "259d6e687a4d3097fb49423d74500fb5f4256f18c7b69440892d8e2d093c04d4"
+        "sha256": "8bf11bc41a0eb63052aa4535e80f9fce8e008422ac466638dfe66483049d0f4a"
       },
       {
         "filename": "places.zip",
@@ -46,7 +46,7 @@
         "sha256": "6a99ca00efbc0be5112e225d4102704c51d5ce3b16e3afd6e4159460595fd12a"
       }
     ],
-    "retrievedAt": "2026-11-30T23:24:46.594024+00:00"
+    "retrievedAt": "2026-12-01T16:05:54.166454+00:00"
   },
   "events": [
     {
@@ -22086,7 +22086,7 @@
     {
       "state": "NY",
       "company": "International Imaging Materials, Inc. (Armor-IIMAK)",
-      "workers": 198,
+      "workers": 199,
       "address": "310 Commerce Drive Amherst, NY, 14228",
       "county": "Erie",
       "industry": "Unknown",
@@ -26642,7 +26642,7 @@
     {
       "state": "NY",
       "company": "The Children's Village",
-      "workers": 200,
+      "workers": 138,
       "address": "1 Echo Hill Dobbs Ferry, NY, 10522",
       "county": "Westchester",
       "industry": "Unknown",
@@ -27287,6 +27287,74 @@
     },
     {
       "state": "NY",
+      "company": "Weil, Gotshal & Manges, LLP",
+      "workers": 157,
+      "address": "600 Madison Avenue New York, NY, 10022",
+      "county": "New York",
+      "industry": "Unknown",
+      "receivedDate": null,
+      "noticeDate": "2026-11-06",
+      "processedDate": null,
+      "postedDate": null,
+      "listedPostedDate": "2026-11-30",
+      "effectiveDate": "2027-02-04",
+      "newsStatus": "unreviewed",
+      "newsUrl": null,
+      "firstNewsDate": null,
+      "latencyDays": null,
+      "evidenceType": "official",
+      "city": "New York",
+      "lat": 40.662712,
+      "lon": -73.938677,
+      "coordinatePrecision": "Census place internal point; approximate region, not worksite",
+      "coordinateSource": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html",
+      "geographyName": "New York city",
+      "geographyId": "3651000",
+      "id": "NY-244",
+      "eventType": "Closure Permanent",
+      "reason": "Other",
+      "sourceUrl": "https://dol.ny.gov/warn-dashboard",
+      "sourceDownloadUrl": "https://public.tableau.com/views/WorkerAdjustmentRetrainingNotificationWARN/WARN.csv?:showVizHome=no",
+      "sourceTitle": "New York DOL WARN dashboard export",
+      "sourceRow": 244,
+      "sourceDateSemantics": "Date Posted is preserved as listedPostedDate. Whether it is the first/original posting has not been verified, so postedDate and latency remain null. Each row is an impacted site, not necessarily a unique company notice."
+    },
+    {
+      "state": "NY",
+      "company": "Weil, Gotshal & Manges, LLP",
+      "workers": 731,
+      "address": "767 5th Avenue New York, NY, 10153",
+      "county": "New York",
+      "industry": "Unknown",
+      "receivedDate": null,
+      "noticeDate": "2026-11-06",
+      "processedDate": null,
+      "postedDate": null,
+      "listedPostedDate": "2026-11-30",
+      "effectiveDate": "2027-02-04",
+      "newsStatus": "unreviewed",
+      "newsUrl": null,
+      "firstNewsDate": null,
+      "latencyDays": null,
+      "evidenceType": "official",
+      "city": "New York",
+      "lat": 40.662712,
+      "lon": -73.938677,
+      "coordinatePrecision": "Census place internal point; approximate region, not worksite",
+      "coordinateSource": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html",
+      "geographyName": "New York city",
+      "geographyId": "3651000",
+      "id": "NY-245",
+      "eventType": "Closure Permanent",
+      "reason": "Other",
+      "sourceUrl": "https://dol.ny.gov/warn-dashboard",
+      "sourceDownloadUrl": "https://public.tableau.com/views/WorkerAdjustmentRetrainingNotificationWARN/WARN.csv?:showVizHome=no",
+      "sourceTitle": "New York DOL WARN dashboard export",
+      "sourceRow": 245,
+      "sourceDateSemantics": "Date Posted is preserved as listedPostedDate. Whether it is the first/original posting has not been verified, so postedDate and latency remain null. Each row is an impacted site, not necessarily a unique company notice."
+    },
+    {
+      "state": "NY",
       "company": "WP Company, LLC",
       "workers": 47,
       "address": "20 West 22nd Street 17th Floor New York, NY, 10010",
@@ -27310,13 +27378,13 @@
       "coordinateSource": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html",
       "geographyName": "New York city",
       "geographyId": "3651000",
-      "id": "NY-244",
+      "id": "NY-246",
       "eventType": "Layoff Permanent",
       "reason": "Other",
       "sourceUrl": "https://dol.ny.gov/warn-dashboard",
       "sourceDownloadUrl": "https://public.tableau.com/views/WorkerAdjustmentRetrainingNotificationWARN/WARN.csv?:showVizHome=no",
       "sourceTitle": "New York DOL WARN dashboard export",
-      "sourceRow": 244,
+      "sourceRow": 246,
       "sourceDateSemantics": "Date Posted is preserved as listedPostedDate. Whether it is the first/original posting has not been verified, so postedDate and latency remain null. Each row is an impacted site, not necessarily a unique company notice."
     },
     {
