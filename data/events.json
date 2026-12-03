@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "retrievedDate": "2026-12-02",
+    "retrievedDate": "2026-12-03",
     "title": "Official WARN source snapshot",
     "counts": {
       "CA": 622,
@@ -28,7 +28,7 @@
       {
         "filename": "wa-db.txt",
         "url": "https://fortress.wa.gov/esd/file/WARN",
-        "sha256": "dc5d286e9f438c61ec6068f047da80599afdda519e81c5747b90ba91752926e2"
+        "sha256": "9d3c1c25ba232acb1cda5588e248d254792661c8620c3cb9d393292a3664ae5a"
       },
       {
         "filename": "ny-csv.txt",
@@ -46,7 +46,7 @@
         "sha256": "6a99ca00efbc0be5112e225d4102704c51d5ce3b16e3afd6e4159460595fd12a"
       }
     ],
-    "retrievedAt": "2026-12-02T13:53:17.758569+00:00"
+    "retrievedAt": "2026-12-03T16:35:00.392353+00:00"
   },
   "events": [
     {
@@ -28285,6 +28285,37 @@
     },
     {
       "state": "WA",
+      "company": "Milgard Windows and Doors",
+      "workers": 131,
+      "address": "Fife",
+      "county": "",
+      "industry": "Unknown",
+      "receivedDate": "2026-12-02",
+      "noticeDate": null,
+      "processedDate": null,
+      "postedDate": null,
+      "listedPostedDate": null,
+      "effectiveDate": "2027-02-12",
+      "newsStatus": "unreviewed",
+      "newsUrl": null,
+      "firstNewsDate": null,
+      "latencyDays": null,
+      "evidenceType": "official",
+      "city": "Fife",
+      "lat": 47.232293,
+      "lon": -122.350611,
+      "coordinatePrecision": "Census place internal point; approximate region, not worksite",
+      "coordinateSource": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html",
+      "geographyName": "Fife city",
+      "geographyId": "5323795",
+      "id": "WA-66f82c1c-c22a-4c13-80ce-21aac720d4b9",
+      "eventType": "Layoff Permanent",
+      "sourceUrl": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?file=66f82c1c-c22a-4c13-80ce-21aac720d4b9.pdf&download=1",
+      "sourceTitle": "Washington ESD WARN public notice",
+      "sourceDateSemantics": "Received Date is agency receipt, not first public posting. Multi-city notices are not split or allocated to cities; unresolved multi-location notices are not plotted."
+    },
+    {
+      "state": "WA",
       "company": "Fred Meyer",
       "workers": 113,
       "address": "Tacoma",
@@ -28699,37 +28730,6 @@
       "id": "WA-a4923eff-f61c-4dc6-a17b-1070a3fdf260",
       "eventType": "Layoff Permanent",
       "sourceUrl": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?file=a4923eff-f61c-4dc6-a17b-1070a3fdf260.pdf&download=1",
-      "sourceTitle": "Washington ESD WARN public notice",
-      "sourceDateSemantics": "Received Date is agency receipt, not first public posting. Multi-city notices are not split or allocated to cities; unresolved multi-location notices are not plotted."
-    },
-    {
-      "state": "WA",
-      "company": "Greenridge Farming Inc",
-      "workers": 193,
-      "address": "Pasco",
-      "county": "",
-      "industry": "Unknown",
-      "receivedDate": "2026-10-02",
-      "noticeDate": null,
-      "processedDate": null,
-      "postedDate": null,
-      "listedPostedDate": null,
-      "effectiveDate": "2026-11-15",
-      "newsStatus": "unreviewed",
-      "newsUrl": null,
-      "firstNewsDate": null,
-      "latencyDays": null,
-      "evidenceType": "official",
-      "city": "Pasco",
-      "lat": 46.266113,
-      "lon": -119.121426,
-      "coordinatePrecision": "Census place internal point; approximate region, not worksite",
-      "coordinateSource": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html",
-      "geographyName": "Pasco city",
-      "geographyId": "5353545",
-      "id": "WA-06fd3a45-2bd2-437f-aff8-eeaac2a07aea",
-      "eventType": "Layoff Permanent",
-      "sourceUrl": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?file=06fd3a45-2bd2-437f-aff8-eeaac2a07aea.pdf&download=1",
       "sourceTitle": "Washington ESD WARN public notice",
       "sourceDateSemantics": "Received Date is agency receipt, not first public posting. Multi-city notices are not split or allocated to cities; unresolved multi-location notices are not plotted."
     }
