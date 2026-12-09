@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "retrievedDate": "2026-12-08",
+    "retrievedDate": "2026-12-09",
     "title": "Official WARN source snapshot",
     "counts": {
       "CA": 652,
@@ -28,7 +28,7 @@
       {
         "filename": "wa-db.txt",
         "url": "https://fortress.wa.gov/esd/file/WARN",
-        "sha256": "5fc55470bea5366fabae63d782f3d41ffcea203b4eea276b91771c039540c95c"
+        "sha256": "ad2a2d001f39f38f3c0d09cacb283c1fb9245ddab3fa3c4ed9b87dde64c62196"
       },
       {
         "filename": "ny-csv.txt",
@@ -46,7 +46,7 @@
         "sha256": "6a99ca00efbc0be5112e225d4102704c51d5ce3b16e3afd6e4159460595fd12a"
       }
     ],
-    "retrievedAt": "2026-12-08T20:28:17.651335+00:00"
+    "retrievedAt": "2026-12-09T05:47:02.375357+00:00"
   },
   "events": [
     {
@@ -29245,6 +29245,37 @@
     },
     {
       "state": "WA",
+      "company": "Silgan Unicep Packaging LLC",
+      "workers": 90,
+      "address": "Spokane",
+      "county": "",
+      "industry": "Unknown",
+      "receivedDate": "2026-12-08",
+      "noticeDate": null,
+      "processedDate": null,
+      "postedDate": null,
+      "listedPostedDate": null,
+      "effectiveDate": "2027-02-06",
+      "newsStatus": "unreviewed",
+      "newsUrl": null,
+      "firstNewsDate": null,
+      "latencyDays": null,
+      "evidenceType": "official",
+      "city": "Spokane",
+      "lat": 47.666935,
+      "lon": -117.433322,
+      "coordinatePrecision": "Census place internal point; approximate region, not worksite",
+      "coordinateSource": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html",
+      "geographyName": "Spokane city",
+      "geographyId": "5367000",
+      "id": "WA-abb7ec5b-9da5-44e4-8233-1c6a71ae1cad",
+      "eventType": "Closure Permanent",
+      "sourceUrl": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?file=abb7ec5b-9da5-44e4-8233-1c6a71ae1cad.pdf&download=1",
+      "sourceTitle": "Washington ESD WARN public notice",
+      "sourceDateSemantics": "Received Date is agency receipt, not first public posting. Multi-city notices are not split or allocated to cities; unresolved multi-location notices are not plotted."
+    },
+    {
+      "state": "WA",
       "company": "Kontoor Brands_Helly Hansen (U.S.) Inc",
       "workers": 61,
       "address": "Sumner",
@@ -29662,34 +29693,6 @@
       "id": "WA-a1561d68-54d8-44d2-9cba-3f1611de06b4",
       "eventType": "Closure Permanent",
       "sourceUrl": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?file=a1561d68-54d8-44d2-9cba-3f1611de06b4.pdf&download=1",
-      "sourceTitle": "Washington ESD WARN public notice",
-      "sourceDateSemantics": "Received Date is agency receipt, not first public posting. Multi-city notices are not split or allocated to cities; unresolved multi-location notices are not plotted."
-    },
-    {
-      "state": "WA",
-      "company": "HMS Host",
-      "workers": 135,
-      "address": "Seatac, Seattle",
-      "county": "",
-      "industry": "Unknown",
-      "receivedDate": "2026-10-23",
-      "noticeDate": null,
-      "processedDate": null,
-      "postedDate": null,
-      "listedPostedDate": null,
-      "effectiveDate": "2026-12-31",
-      "newsStatus": "unreviewed",
-      "newsUrl": null,
-      "firstNewsDate": null,
-      "latencyDays": null,
-      "evidenceType": "official",
-      "city": "Seatac, Seattle",
-      "lat": null,
-      "lon": null,
-      "coordinatePrecision": "Multiple locations; workers not allocated to cities; not plotted",
-      "id": "WA-690dbc4e-6123-41da-89c0-a4d6af7a27e7",
-      "eventType": "Closure Permanent",
-      "sourceUrl": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?file=690dbc4e-6123-41da-89c0-a4d6af7a27e7.pdf&download=1",
       "sourceTitle": "Washington ESD WARN public notice",
       "sourceDateSemantics": "Received Date is agency receipt, not first public posting. Multi-city notices are not split or allocated to cities; unresolved multi-location notices are not plotted."
     }
