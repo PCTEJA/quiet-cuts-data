@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "retrievedDate": "2026-12-12",
+    "retrievedDate": "2026-12-15",
     "title": "Official WARN source snapshot",
     "counts": {
       "CA": 655,
@@ -28,7 +28,7 @@
       {
         "filename": "wa-db.txt",
         "url": "https://fortress.wa.gov/esd/file/WARN",
-        "sha256": "132bcfab587b9ae0abb83d6d6e8254d96241a384546d645e6917e85de7f69878"
+        "sha256": "cdb72ae41eae44f7ee0762c0cc681f8d6f4f7aedc196ae8d5c5cb6f20426fa48"
       },
       {
         "filename": "ny-csv.txt",
@@ -46,7 +46,7 @@
         "sha256": "6a99ca00efbc0be5112e225d4102704c51d5ce3b16e3afd6e4159460595fd12a"
       }
     ],
-    "retrievedAt": "2026-12-12T11:08:09.087753+00:00"
+    "retrievedAt": "2026-12-15T05:09:16.557824+00:00"
   },
   "events": [
     {
@@ -29341,6 +29341,34 @@
     },
     {
       "state": "WA",
+      "company": "Boeing",
+      "workers": 835,
+      "address": "Puget Sound",
+      "county": "",
+      "industry": "Unknown",
+      "receivedDate": "2026-12-10",
+      "noticeDate": null,
+      "processedDate": null,
+      "postedDate": null,
+      "listedPostedDate": null,
+      "effectiveDate": "2027-01-22",
+      "newsStatus": "unreviewed",
+      "newsUrl": null,
+      "firstNewsDate": null,
+      "latencyDays": null,
+      "evidenceType": "official",
+      "city": "Puget Sound",
+      "lat": null,
+      "lon": null,
+      "coordinatePrecision": "Unresolved; not plotted",
+      "id": "WA-90eaff62-a60d-438a-9759-1af4e60f5a9c",
+      "eventType": "Layoff Permanent",
+      "sourceUrl": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?file=90eaff62-a60d-438a-9759-1af4e60f5a9c.pdf&download=1",
+      "sourceTitle": "Washington ESD WARN public notice",
+      "sourceDateSemantics": "Received Date is agency receipt, not first public posting. Multi-city notices are not split or allocated to cities; unresolved multi-location notices are not plotted."
+    },
+    {
+      "state": "WA",
       "company": "Silgan Unicep Packaging LLC",
       "workers": 90,
       "address": "Spokane",
@@ -29758,37 +29786,6 @@
       "id": "WA-907a8cf2-3fe7-447d-b209-c5d23cb95efb",
       "eventType": "Layoff Temporary",
       "sourceUrl": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?file=907a8cf2-3fe7-447d-b209-c5d23cb95efb.pdf&download=1",
-      "sourceTitle": "Washington ESD WARN public notice",
-      "sourceDateSemantics": "Received Date is agency receipt, not first public posting. Multi-city notices are not split or allocated to cities; unresolved multi-location notices are not plotted."
-    },
-    {
-      "state": "WA",
-      "company": "Henry Bosma Orchards",
-      "workers": 90,
-      "address": "Granger",
-      "county": "",
-      "industry": "Unknown",
-      "receivedDate": "2026-10-27",
-      "noticeDate": null,
-      "processedDate": null,
-      "postedDate": null,
-      "listedPostedDate": null,
-      "effectiveDate": "2026-11-30",
-      "newsStatus": "unreviewed",
-      "newsUrl": null,
-      "firstNewsDate": null,
-      "latencyDays": null,
-      "evidenceType": "official",
-      "city": "Granger",
-      "lat": 46.345295,
-      "lon": -120.192673,
-      "coordinatePrecision": "Census place internal point; approximate region, not worksite",
-      "coordinateSource": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html",
-      "geographyName": "Granger city",
-      "geographyId": "5327960",
-      "id": "WA-a1561d68-54d8-44d2-9cba-3f1611de06b4",
-      "eventType": "Closure Permanent",
-      "sourceUrl": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?file=a1561d68-54d8-44d2-9cba-3f1611de06b4.pdf&download=1",
       "sourceTitle": "Washington ESD WARN public notice",
       "sourceDateSemantics": "Received Date is agency receipt, not first public posting. Multi-city notices are not split or allocated to cities; unresolved multi-location notices are not plotted."
     }
