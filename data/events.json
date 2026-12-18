@@ -28,7 +28,7 @@
       {
         "filename": "wa-db.txt",
         "url": "https://fortress.wa.gov/esd/file/WARN",
-        "sha256": "ba26374c88b6a4b4bc001f884f7a1108b3fd9bffe16b91ec9904293db55aaff2"
+        "sha256": "98f00a7110c5edfef76adb83b72498586924e01ffd72c138f7443748fc9ffc19"
       },
       {
         "filename": "ny-csv.txt",
@@ -46,7 +46,7 @@
         "sha256": "6a99ca00efbc0be5112e225d4102704c51d5ce3b16e3afd6e4159460595fd12a"
       }
     ],
-    "retrievedAt": "2026-12-18T00:40:52.172508+00:00"
+    "retrievedAt": "2026-12-18T22:48:24.675071+00:00"
   },
   "events": [
     {
@@ -29853,6 +29853,37 @@
     },
     {
       "state": "WA",
+      "company": "James King Roofing LLC",
+      "workers": 108,
+      "address": "Fife",
+      "county": "",
+      "industry": "Unknown",
+      "receivedDate": "2026-12-18",
+      "noticeDate": null,
+      "processedDate": null,
+      "postedDate": null,
+      "listedPostedDate": null,
+      "effectiveDate": "2026-12-18",
+      "newsStatus": "unreviewed",
+      "newsUrl": null,
+      "firstNewsDate": null,
+      "latencyDays": null,
+      "evidenceType": "official",
+      "city": "Fife",
+      "lat": 47.232293,
+      "lon": -122.350611,
+      "coordinatePrecision": "Census place internal point; approximate region, not worksite",
+      "coordinateSource": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html",
+      "geographyName": "Fife city",
+      "geographyId": "5323795",
+      "id": "WA-74ead6f3-d21b-46b3-954d-8ffb5e836ad5",
+      "eventType": "Closure Permanent",
+      "sourceUrl": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?file=74ead6f3-d21b-46b3-954d-8ffb5e836ad5.pdf&download=1",
+      "sourceTitle": "Washington ESD WARN public notice",
+      "sourceDateSemantics": "Received Date is agency receipt, not first public posting. Multi-city notices are not split or allocated to cities; unresolved multi-location notices are not plotted."
+    },
+    {
+      "state": "WA",
       "company": "Boeing",
       "workers": 835,
       "address": "Puget Sound",
@@ -30267,37 +30298,6 @@
       "id": "WA-e1e5d504-f146-43c2-b75c-d770809263ba",
       "eventType": "Closure Permanent",
       "sourceUrl": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?file=e1e5d504-f146-43c2-b75c-d770809263ba.pdf&download=1",
-      "sourceTitle": "Washington ESD WARN public notice",
-      "sourceDateSemantics": "Received Date is agency receipt, not first public posting. Multi-city notices are not split or allocated to cities; unresolved multi-location notices are not plotted."
-    },
-    {
-      "state": "WA",
-      "company": "Double M Orchards",
-      "workers": 220,
-      "address": "Quincy",
-      "county": "",
-      "industry": "Unknown",
-      "receivedDate": "2026-10-28",
-      "noticeDate": null,
-      "processedDate": null,
-      "postedDate": null,
-      "listedPostedDate": null,
-      "effectiveDate": "2026-12-18",
-      "newsStatus": "unreviewed",
-      "newsUrl": null,
-      "firstNewsDate": null,
-      "latencyDays": null,
-      "evidenceType": "official",
-      "city": "Quincy",
-      "lat": 47.235877,
-      "lon": -119.849079,
-      "coordinatePrecision": "Census place internal point; approximate region, not worksite",
-      "coordinateSource": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html",
-      "geographyName": "Quincy city",
-      "geographyId": "5357115",
-      "id": "WA-907a8cf2-3fe7-447d-b209-c5d23cb95efb",
-      "eventType": "Layoff Temporary",
-      "sourceUrl": "https://fortress.wa.gov/esd/file/WARN/Public/DownloadFile.aspx?file=907a8cf2-3fe7-447d-b209-c5d23cb95efb.pdf&download=1",
       "sourceTitle": "Washington ESD WARN public notice",
       "sourceDateSemantics": "Received Date is agency receipt, not first public posting. Multi-city notices are not split or allocated to cities; unresolved multi-location notices are not plotted."
     }
