@@ -87,7 +87,9 @@ GoGo Bus Tours Inc .d/b/a 2gobus,2026-03-31,2026-01-15,2026-03-18,"172 Montrose 
 "H&M Fashion USA, Inc.",2026-09-04,2026-06-05,2026-07-22,"110 5th Avenue, 11th floor  New York, NY, 10011",New York,Layoff,Permanent,Other,14,76,76
 Health Research Inc.,2026-12-24,2026-09-24,2026-11-10,"Elm & Carlton Sts  Buffalo, NY, 14203",Erie,Closure,Permanent,Contract Termination,3,760,760
 "HNI Workplace Furnishings, LLC.",2026-08-16,2026-03-05,2026-06-16,"One Gunlocke Drive  Wayland, NY, 14572",Steuben,Closure,Permanent,Other,30,123,123
+Hudson Valley Chicken LLC,2026-11-20,2026-11-20,2026-12-29,"346 Airport Rd  Mongaup Valley, NY, 12762",Sullivan,Layoff,Permanent,Fire,2,1,1
 "Hudson Valley Fish Farm, Inc.",2026-10-28,2026-07-30,2026-09-08,"4269 Route 9  Hudson, NY, 12534",Columbia,Closure,Permanent,Economic,33,47,47
+HVFG LLC,2026-11-20,2026-11-20,2026-12-29,"346 Airport Rd  Mongaup Valley, NY, 12762",Sullivan,Layoff,Permanent,Fire,1,32,32
 Hyatt Corporation,2026-09-29,2026-07-01,2026-08-04,"130 W 44th St Chatwal NY Hotel New York, NY, 10036",New York,Layoff,Permanent,Other,11,52,52
 Independence Care System,2026-07-30,2026-05-01,2026-06-25,"400 East Fordham Road 12th Floor Bronx, NY, 10458",Bronx,Closure,Permanent,Contract Loss Economic Other,1,89,89
 "International Imaging Materials, Inc. (Armor-IIMAK)",2026-07-31,2026-04-27,2026-05-05,"310 Commerce Drive  Amherst, NY, 14228",Erie,Closure,Permanent,Economic,45,199,199
